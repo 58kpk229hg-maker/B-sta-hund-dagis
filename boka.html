@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <!-- Grundinställningar för sidan -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boka plats | Bästa Kompis Hunddagis</title>
+
+    <!-- Kopplar CSS och sidans ikon -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Hämtar typsnitt från Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Sidans huvud med logotyp och navigation -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logotypen länkar tillbaka till startsidan -->
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Bästa Kompis Hunddagis logotyp">
+            <span>Bästa Kompis<br>HUNDDAGIS</span>
+        </a>
+
+        <!-- Länkar till webbplatsens olika sidor -->
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="personal.html">Personal</a></li>
+            <li><a href="priser.html">Priser</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+
+        <!-- Knapp som leder till bokningssidan -->
+        <a href="boka.html" class="cta-button">Boka plats</a>
+    </nav>
+</header>
+
+<!-- Här börjar sidans huvudinnehåll -->
+<main>
+
+    <!-- Introduktion till bokningssidan -->
+    <section class="page-intro">
+        <p class="small-heading">VÄLKOMMEN SOM HUNDFAMILJ</p>
+        <h1>Boka plats</h1>
+        <p>Vi tar gärna emot nya hundkompisar och vill lära känna både dig och din hund. Fyll i en bokningsförfrågan så kontaktar vi dig.</p>
+    </section>
+
+    <!-- Information om bokningen och bokningsformuläret -->
+    <section class="boka-plats">
+        <h2>Boka direkt online!</h2>
+        <p>Vi rekommenderar att du och din hund besöker oss innan inskolningen, så att ni får möjlighet att bekanta er med miljön och träffa personalen.</p>
+
+        <!-- Länk som leder ner till bokningsformuläret -->
+        <a href="#bokningsformular" class="boka-knapp">Gå till bokningsformuläret</a>
+
+        <!-- Själva bokningsformuläret -->
+        <div id="bokningsformular" class="bokningsformular">
+            <h3>Skicka en bokningsförfrågan</h3>
+            <p>Fyll i uppgifterna nedan så kontaktar vi dig angående din bokning.</p>
+
+            <form action="#" method="get">
+
+                <!-- Fält för kontaktuppgifter -->
+                <label for="namn">Ditt namn</label>
+                <input type="text" id="namn" name="namn" required>
+
+                <label for="telefon">Telefonnummer</label>
+                <input type="tel" id="telefon" name="telefon" required>
+
+                <!-- Fält med information om hunden -->
+                <label for="hund">Hundens namn</label>
+                <input type="text" id="hund" name="hund" required>
+
+                <label for="datum">Önskat startdatum</label>
+                <input type="date" id="datum" name="datum" required>
+
+                <!-- Val av önskat schema -->
+                <label for="schema">Önskat schema</label>
+                <select id="schema" name="schema" required>
+                    <option value="">Välj antal dagar</option>
+                    <option value="Heltid">Heltid – 5 dagar/vecka</option>
+                    <option value="Deltid 3 dagar">Deltid – 3 dagar/vecka</option>
+                    <option value="Deltid 2 dagar">Deltid – 2 dagar/vecka</option>
+                </select>
+
+                <!-- Extra information från besökaren -->
+                <label for="meddelande">Övrig information</label>
+                <textarea id="meddelande" name="meddelande" rows="4"></textarea>
+
+                <!-- Knapp för att skicka formuläret -->
+                <button type="submit" class="primary-button">Skicka bokningsförfrågan</button>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<!-- Sidfot med kontaktuppgifter och öppettider -->
+<footer>
+    <h2>Bästa Kompis Hunddagis</h2>
+    <p>Rosendalsvägen 22, 756 44 Uppsala</p>
+    <p>Telefon: 018-777 20 10</p>
+    <p>E-post: kontakt@bastakompis.se</p>
+    <p>Öppettider: Måndag–fredag 06.30–18.00</p>
+
+    <!-- Information om upphovsrätt -->
+    <p class="copyright">© 2026 Bästa Kompis Hunddagis. Alla rättigheter förbehållna.</p>
+</footer>
+
+</body>
+</html>

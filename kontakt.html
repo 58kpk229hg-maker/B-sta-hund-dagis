@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <!-- Grundinställningar för sidan -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Bästa Kompis Hunddagis</title>
+
+    <!-- Kopplar CSS och sidans ikon -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Hämtar typsnitt från Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Sidans huvud med logotyp och navigation -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logotypen länkar till startsidan -->
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Bästa Kompis Hunddagis logotyp">
+            <span>Bästa Kompis<br>HUNDDAGIS</span>
+        </a>
+
+        <!-- Länkar till webbplatsens olika sidor -->
+        <ul class="nav-links">
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="om-oss.html">Om oss</a></li>
+            <li><a href="personal.html">Personal</a></li>
+            <li><a href="priser.html">Priser</a></li>
+            <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+
+        <!-- Knapp till bokningssidan -->
+        <a href="boka.html" class="cta-button">Boka plats</a>
+    </nav>
+</header>
+
+<!-- Här börjar sidans huvudinnehåll -->
+<main>
+
+    <!-- Introduktion till kontaktsidan -->
+    <section class="contact-hero">
+        <p class="small-heading">VI FINNS HÄR FÖR DIG</p>
+        <h1>Har du frågor?</h1>
+        <p>Vi hjälper dig gärna! Oavsett om du undrar över våra priser, inskolningen eller hur en dag hos oss fungerar är du varmt välkommen att höra av dig.</p>
+    </section>
+
+    <!-- Sektion med kontaktuppgifter och kontaktformulär -->
+    <section class="contact-section">
+
+        <!-- Hunddagisets kontaktuppgifter -->
+        <div class="contact-info">
+            <h2>Kontakta oss</h2>
+            <p>Vill du veta mer om Bästa Kompis Hunddagis eller har du frågor om lediga platser? Kontakta oss så berättar vi mer!</p>
+
+            <div class="contact-item">
+                <h3>Adress</h3>
+                <p>Rosendalsvägen 22</p>
+                <p>756 44 Uppsala</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Telefon</h3>
+                <p><a href="tel:0187772010">018-777 20 10</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>E-post</h3>
+                <p><a href="mailto:kontakt@bastakompis.se">kontakt@bastakompis.se</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Öppettider</h3>
+                <p>Måndag–fredag</p>
+                <p>06.30–18.00</p>
+                <p>Stängt på röda dagar.</p>
+            </div>
+        </div>
+
+        <!-- Formulär där besökaren kan skicka en fråga -->
+        <div class="contact-form">
+            <h2>Skicka en fråga</h2>
+            <p>Fyll i formuläret nedan så återkommer vi så snart vi kan.</p>
+
+            <form action="#" method="post">
+
+                <!-- Fält för besökarens uppgifter -->
+                <div class="form-group">
+                    <label for="name">Namn</label>
+                    <input type="text" id="name" name="name" placeholder="Ditt namn" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-postadress</label>
+                    <input type="email" id="email" name="email" placeholder="Din e-postadress" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dog">Hundens namn</label>
+                    <input type="text" id="dog" name="dog" placeholder="Hundens namn">
+                </div>
+
+                <!-- Besökaren väljer vad frågan handlar om -->
+                <div class="form-group">
+                    <label for="subject">Vad gäller din fråga?</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Välj ett ämne</option>
+                        <option value="platser">Lediga platser</option>
+                        <option value="priser">Priser</option>
+                        <option value="inskolning">Inskolning</option>
+                        <option value="ovrigt">Övriga frågor</option>
+                    </select>
+                </div>
+
+                <!-- Fält där besökaren skriver sitt meddelande -->
+                <div class="form-group">
+                    <label for="message">Meddelande</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Skriv din fråga här..." required></textarea>
+                </div>
+
+                <button type="submit" class="primary-button">Skicka meddelande</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sektion med vanliga frågor och svar -->
+    <section class="question-section">
+        <p class="small-heading">BRA ATT VETA</p>
+        <h2>Vanliga frågor</h2>
+        <p class="question-intro">Här har vi samlat svar på några av de vanligaste frågorna om vår verksamhet.</p>
+
+        <div class="question-container">
+
+            <!-- Varje fråga kan öppnas för att visa sitt svar -->
+            <details class="question">
+                <summary>Vilka hundar är välkomna hos er?</summary>
+                <p>Alla hundar är välkomna, oavsett ras och storlek, så länge de trivs i grupp. Hunden ska vara minst 6 månader gammal, vaccinerad enligt rekommendationerna och försäkrad.</p>
+            </details>
+
+            <details class="question">
+                <summary>Hur fungerar inskolningen?</summary>
+                <p>Hunden skolas in i sin egen takt med korta dagar i början som förlängs stegvis. Inskolningen tar vanligtvis en till två veckor och ingår i månadsavgiften.</p>
+            </details>
+
+            <details class="question">
+                <summary>Hur stora är grupperna?</summary>
+                <p>Vi är fyra medarbetare och delar in hundarna i mindre grupper utifrån storlek, ålder och temperament. Det finns alltid personal som är närvarande och har uppsikt över hundarna.</p>
+            </details>
+
+            <details class="question">
+                <summary>Vad behöver jag ta med?</summary>
+                <p>Du behöver bara ta med hunden, koppel och eventuell medicin. Om din hund har särskild mat eller en favoritfilt är du välkommen att ta med den.</p>
+            </details>
+
+            <details class="question">
+                <summary>Vad händer om min hund blir sjuk?</summary>
+                <p>Sjuka hundar behöver stanna hemma för att inte smitta andra. Om din hund blir dålig under dagen kontaktar vi dig direkt.</p>
+            </details>
+
+            <details class="question">
+                <summary>Hur fungerar det med mat?</summary>
+                <p>Hundägaren tar med hundens egen mat. Vi ser till att hunden får sin mat vid rätt tid och enligt ägarens instruktioner. Färskt vatten finns alltid tillgängligt.</p>
+            </details>
+
+            <details class="question">
+                <summary>Har ni stängt någon gång under året?</summary>
+                <p>Vi har öppet måndag till fredag kl. 06.30–18.00. På röda dagar är vi stängda. Eventuella övriga stängningsdagar meddelar vi i god tid.</p>
+            </details>
+        </div>
+
+        <!-- Avslutande kontaktinformation -->
+        <div class="question-contact">
+            <h3>Hittade du inte svaret du söker?</h3>
+            <p>Hör gärna av dig till oss så hjälper vi dig!</p>
+            <a href="mailto:kontakt@bastakompis.se" class="primary-button">Kontakta oss</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Sidfot med kontaktuppgifter och öppettider -->
+<footer>
+    <h2>Bästa Kompis Hunddagis</h2>
+    <p>Rosendalsvägen 22, 756 44 Uppsala</p>
+    <p>Telefon: 018-777 20 10</p>
+    <p>E-post: kontakt@bastakompis.se</p>
+    <p>Öppettider: Måndag–fredag 06.30–18.00</p>
+
+    <!-- Information om upphovsrätt -->
+    <p class="copyright">© 2026 Bästa Kompis Hunddagis. Alla rättigheter förbehållna.</p>
+</footer>
+
+</body>
+</html>
